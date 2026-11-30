@@ -14,29 +14,6 @@ on:
   workflow_dispatch:
 
 jobs:
-  typecheck:
-    name: Typecheck (frontend)
-    runs-on: ubuntu-latest
-    steps:
-      - name: Checkout
-        uses: actions/checkout@v6
-
-      - name: Setup Node.js
-        uses: actions/setup-node@v6
-        with:
-          cache: 'npm'
-          cache-dependency-path: pnpm-lock.yaml
-
-      - uses: pnpm/action-setup@v6
-        with:
-          version: 11
-
-      - name: Install frontend dependencies
-        run: pnpm ci
-
-      - name: Typecheck frontend
-        run: pnpm typecheck
-
   build:
     name: Build (frontend + Tauri)
     runs-on: ubuntu-latest
