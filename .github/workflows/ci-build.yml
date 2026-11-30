@@ -57,7 +57,7 @@ jobs:
 
       - name: Install frontend dependencies
         run: pnpm ci
-        
+
       - name: Build frontend
         run: pnpm build
         env:

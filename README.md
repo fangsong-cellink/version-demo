@@ -100,3 +100,5 @@ For the bot to work, GitHub Actions must have permission to create PRs. Enable t
 ![image.png](./docs/image.png)
 
 Without this setting, the workflow will fail with `HttpError: GitHub Actions is not permitted to create or approve pull requests`.
+
+<!-- human touch -->
